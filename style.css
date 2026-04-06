@@ -1,0 +1,15 @@
+h1{
+    text-align:center;
+    color:orange;
+    font-size:85px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img{
+    width:400px;
+    height:300px;
+    border-radius:14px;
+    display: flex;
+    justify-content:left;
+    margin:0 auto;
+}
